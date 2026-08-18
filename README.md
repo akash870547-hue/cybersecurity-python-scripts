@@ -1,33 +1,103 @@
-# Cybersecurity Python Scripts — Beginner Collection
+# 🛡️ CyberSecPy Toolkit
 
-20 small Python security/networking utilities for learning, portfolio building, and authorized lab use.
+> Python-based cybersecurity utilities for security research,
+> network analysis, reconnaissance, and ethical hacking practice.
 
-## Scripts
-1. Password Strength Checker
-2. Hash Generator & Identifier
-3. Base64 Encoder/Decoder
-4. IP Information Lookup
-5. Port Scanner
-6. Banner Grabber
-7. DNS Lookup
-8. WHOIS Lookup
-9. Subdomain Finder
-10. URL Status Checker
-11. HTTP Header Checker
-12. URL Encoder/Decoder
-13. Caesar/Vigenere Cipher
-14. File Hash Integrity Checker
-15. Secure Password Generator
-16. Ping/Host Availability Checker
-17. robots.txt Analyzer
-18. Email Header Analyzer
-19. JWT Decoder/Inspector
-20. PCAP Protocol Counter
+[Python] [Cybersecurity] [Networking] [VAPT] [Ethical Hacking]
 
-## Requirements
-Most scripts use only the Python standard library. `20_pcap_protocol_counter.py` requires Scapy:
+## 🎯 About the Project
+Short strong introduction
 
-```bash
+## 🚀 What This Repository Covers
+Reconnaissance
+Network Security
+Web Security
+Cryptography
+OSINT
+Digital Forensics
+Security Analysis
+
+## 🧰 Tools Included
+
+### 🔐 Authentication & Password Security
+- Password Strength Checker
+- Secure Password Generator
+- Hash Generator & Identifier
+- File Hash Integrity Checker
+
+### 🌐 Network & Reconnaissance
+- Port Scanner
+- Banner Grabber
+- DNS Lookup
+- WHOIS Lookup
+- IP Information Lookup
+- Subdomain Finder
+- Ping/Host Availability Checker
+
+### 🌍 Web Security
+- URL Status Checker
+- HTTP Header Checker
+- robots.txt Analyzer
+- URL Encoder/Decoder
+- JWT Decoder/Inspector
+
+### 🔎 Analysis & Forensics
+- Email Header Analyzer
+- PCAP Protocol Counter
+
+### 🔢 Encoding & Cryptography
+- Base64 Encoder/Decoder
+- Caesar/Vigenère Cipher
+
+## 🛠️ Technologies
+Python
+Socket
+Requests/HTTP
+DNS
+Scapy
+Hashlib
+JWT
+Networking
+
+## ⚙️ Installation
+
+git clone ...
+cd CyberSecPy
+python ...
+
+## 💻 Usage
+
+Examples for important tools
+
+## 📊 Skill Coverage
+
+Networking █████████
+Python ████████
+Recon ████████
+Web Security ███████
+Security Analysis ███████
+
+## 🧠 Learning Objectives
+- Automate repetitive security tasks
+- Understand network protocols
+- Build security tooling with Python
+- Practice reconnaissance and enumeration
+- Analyze network traffic and security artifacts
+
+## 🔮 Roadmap
+- Multithreaded scanners
+- JSON/CSV reporting
+- Async reconnaissance
+- Web vulnerability detection
+- Logging & structured output
+- Modular CLI framework
+
+## ⚠️ Disclaimer
+For educational purposes and authorized security testing only.
+
+## 👨‍💻 Author
+Akash Saraswat
+Cybersecurity | VAPT | Ethical Hacking
 pip install scapy
 ```
 
